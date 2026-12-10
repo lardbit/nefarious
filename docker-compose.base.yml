@@ -107,9 +107,9 @@ services:
       - ./transmission-settings.json:/config/settings.json:ro
 
   # auto update service (to be extended)
-  # https://github.com/containrrr/watchtower
+  # https://github.com/nicholas-fedor/watchtower
   watchtower-base:
-    image: containrrr/watchtower
+    image: ghcr.io/nicholas-fedor/watchtower:1.25.0
     restart: always
     command: --label-enable --cleanup
     environment:
