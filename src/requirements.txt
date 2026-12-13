@@ -2,7 +2,7 @@ celery==5.6.3
 kombu==5.6.2
 celery-singleton==0.3.1
 dj-database-url==0.5.0
-Django==6.1.1
+Django==6.1.4
 defusedxml==0.7.1
 django-filter==26.1
 djangorestframework==3.18.1
